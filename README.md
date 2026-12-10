@@ -6,7 +6,7 @@ Dieses Repository dient der öffentlichen Bereitstellung freigegebener DorfID-Ve
 
 ## Öffentliche Infowebsite
 
-Die statische Infowebsite liegt unter `docs/index.html`. GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/docs` → Save. Nach erfolgreicher Bereitstellung: https://bitkauz.github.io/DorfID-Updates/.
+Die statische Infowebsite (V0.4) liegt unter `docs/`: `index.html` als Einstiegsseite, `entdecken.html`, `anwendungen.html`, `sicherheit.html`, `organisationen.html`, `entwickler.html`, `entwicklung.html`, `downloads.html` und `hilfe.html`. Gemeinsame Gestaltung: `docs/assets/site.css`; bestehendes Branding: `docs/assets/branding/`. Die bisherigen Sprungmarken der Startseite bleiben als Einstiege zu den Unterseiten erhalten. GitHub Pages: Settings → Pages → Deploy from a branch → `main` → `/docs` → Save. Nach erfolgreicher Bereitstellung: https://bitkauz.github.io/DorfID-Updates/.
 
 Die Website ist eine Informationsseite, kein Anmeldedienst. Vor dem öffentlichen Betrieb sind die erforderlichen Anbieter- und Datenschutzinformationen zu ergänzen. Keine vertraulichen Entwicklungsunterlagen, Zugangsdaten oder personenbezogenen Daten veröffentlichen.
 
